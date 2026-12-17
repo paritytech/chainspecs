@@ -1,0 +1,21 @@
+{
+  "bootNodes": [
+    "/dns/sqlite.dotsamalabs.com/tcp/30333/p2p/12D3KooWAqphy9225nVMYe9cf3ZBtdyBydueJ3whTPpMw7knubCi",
+    "/dns/sqlite.dotsamalabs.com/tcp/443/wss/p2p/12D3KooWAqphy9225nVMYe9cf3ZBtdyBydueJ3whTPpMw7knubCi"
+  ],
+  "chainType": "Live",
+  "codeSubstitutes": {},
+  "genesis": {
+    "stateRootHash": "0x2fd65cc68e6f0598888cac506817500f554e4173abe0bd188c5f61599a50f10c"
+  },
+  "id": "sqlite_chain_paseo",
+  "name": "SQLite Chain (Paseo)",
+  "para_id": 2010,
+  "properties": {
+    "ss58Format": 42,
+    "tokenDecimals": 10,
+    "tokenSymbol": "PAS"
+  },
+  "relay_chain": "paseo",
+  "telemetryEndpoints": null
+}
